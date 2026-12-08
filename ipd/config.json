@@ -2,11 +2,11 @@
     "Description": "Configuration file for EcoSimpy simulation",
     "License": "GPL-3.0",
     "paths": {
-        "app": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd/ipd",
-        "runs": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd/ipd/runs/",
-        "results": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd/ipd/results/",
-        "analisys": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd/ipd/analisys/",
-        "models": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd/ipd/models/",
-        "scenarios": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd/ipd/scenarios/"
+        "app": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd_ESp_v0.0.4/ipd/ipd",
+        "runs": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd_ESp_v0.0.4/ipd/ipd/runs/",
+        "results": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd_ESp_v0.0.4/ipd/ipd/results/",
+        "analisys": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd_ESp_v0.0.4/ipd/ipd/analisys/",
+        "models": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd_ESp_v0.0.4/ipd/ipd/models/",
+        "scenarios": "/home/rivero/Dropbox/Workspace_Current/Projects/Apps/EcoSim/EcoSimpy_dev/ipd_nathan/ipd_ESp_v0.0.4/ipd/ipd/scenarios/"
     }
 }

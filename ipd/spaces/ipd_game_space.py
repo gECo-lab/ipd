@@ -18,13 +18,11 @@ class IpdGame(Space):
 
     def __init__(self, 
                  model, 
-                 name, 
-                 variables
+                 name
                  ):
         """ Intialize abstract market """
         super().__init__(model, 
-                         name, 
-                         variables
+                         name
                          )
         self.players = []
         self.birth_counter = 0
@@ -37,8 +35,8 @@ class IpdGame(Space):
         # if self.model.schedule.step > 0 and self.model.schedule.step % 100 == 0:
         #     self.moran_step()
 
-        if self.model.schedule.step == 100:
-            self.random_birth_death_test()
+      #  if self.model.schedule.step == 100:
+      #       self.random_birth_death_test()
         
     def matching(self):
         """ Match the agents in pairs"""
@@ -77,12 +75,6 @@ class IpdGame(Space):
 
     #     self.model.enter_simulation(child.name, child)
 
-    def get_agent_def(self, agent_type):
-
-        for agent_def in self.model.agents_original_def:
-            if agent_def["agent_type"] == agent_type:
-                return agent_def
-        raise ValueError(f"Agent type {agent_type} not found.")
 
     def select_reproducer(self):
         agents = list(self.model.agents.values())
@@ -132,7 +124,9 @@ class IpdGame(Space):
 
         child = self.create_child(reproducer)
 
+        self.model.enter_simulation(child.name, child)
 
+        
     def get_agent_def(self, agent_type):
         for agent_def in self.model.agents_original_def:
             if agent_def["agent_type"] == agent_type:

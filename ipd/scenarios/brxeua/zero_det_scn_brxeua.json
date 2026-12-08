@@ -1,0 +1,312 @@
+{
+  "scenarios": {
+    "ZD_Scenarios_ZD_x_AALD": {
+      "scenario_type": "Scenario",
+      "scenario_parameters": {
+        "no_of_runs": 5,
+        "reset_each_run": true,
+        "step_unit": "step",
+        "step_interval": 1,
+        "no_of_steps": 1000
+      },
+      "scenario_variables": {
+        "Scenario": {
+          "payoffs": {
+            "var_type": "deterministic",
+            "var_value": 0.0
+          }
+        }
+      },
+      "spaces_init": {},
+      "agents_init": {
+        "BadPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "all_d",
+            "observed": true
+          }
+        },
+        "ZDExtortionPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "zd_ext",
+            "observed": true
+          }
+        }
+      }
+    },
+    "ZD_Scenarios_ZD_x_TFT": {
+      "scenario_type": "Scenario",
+      "scenario_parameters": {
+        "no_of_runs": 5,
+        "reset_each_run": true,
+        "step_unit": "step",
+        "step_interval": 1,
+        "no_of_steps": 1000
+      },
+      "scenario_variables": {
+        "Scenario": {
+          "payoffs": {
+            "var_type": "deterministic",
+            "var_value": 0.0
+          }
+        }
+      },
+      "spaces_init": {},
+      "agents_init": {
+        "TitForTatWithRecallPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "tft_rcl",
+            "observed": true
+          }
+        },
+        "ZDExtortionPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "zd_ext",
+            "observed": true
+          }
+        }
+      }
+    },
+    "ZD_Scenarios_ZD_x_ZD": {
+      "scenario_type": "Scenario",
+      "scenario_parameters": {
+        "no_of_runs": 5,
+        "reset_each_run": true,
+        "step_unit": "step",
+        "step_interval": 1,
+        "no_of_steps": 1000
+      },
+      "scenario_variables": {
+        "Scenario": {
+          "payoffs": {
+            "var_type": "deterministic",
+            "var_value": 0.0
+          }
+        }
+      },
+      "spaces_init": {},
+      "agents_init": {
+        "ZDExtortionPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "zd_ext",
+            "observed": true
+          }
+        }
+      }
+    },
+    "ZD_Scenarios_ZD_x_ALLC": {
+      "scenario_type": "Scenario",
+      "scenario_parameters": {
+        "no_of_runs": 5,
+        "reset_each_run": true,
+        "step_unit": "step",
+        "step_interval": 1,
+        "no_of_steps": 1000
+      },
+      "scenario_variables": {
+        "Scenario": {
+          "payoffs": {
+            "var_type": "deterministic",
+            "var_value": 0.0
+          }
+        }
+      },
+      "spaces_init": {},
+      "agents_init": {
+        "GoodPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "all_c",
+            "observed": true
+          }
+        },
+        "ZDExtortionPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "zd_ext",
+            "observed": true
+          }
+        }
+      }
+    }
+  }
+}

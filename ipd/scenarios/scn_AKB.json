@@ -1,0 +1,601 @@
+{
+  "scenarios": {
+    "equal_strategies": {
+      "scenario_type": "Scenario",
+      "scenario_parameters": {
+        "no_of_runs": 5,
+        "reset_each_run": true,
+        "step_unit": "step",
+        "step_interval": 1,
+        "no_of_steps": 500
+      },
+      "scenario_variables": {
+        "Scenario": {
+          "payoffs": {
+            "var_type": "deterministic",
+            "var_value": 0.0
+          }
+        }
+      },
+      "spaces_init": {},
+      "agents_init": {
+        "GoodPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "all_c",
+            "observed": true
+          }
+        },
+        "BadPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "all_d",
+            "observed": true
+          }
+        },
+        "RandomPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "random",
+            "observed": true
+          }
+        },
+        "TitForTatWithRecallPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "tft_rcl",
+            "observed": true
+          }
+        },
+        "RancorousPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "grim_rcl",
+            "observed": true
+          }
+        },
+        "PeriodicPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "perCD",
+            "observed": true
+          }
+        },
+        "HardTitForTatPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "hard_tft",
+            "observed": true
+          }
+        },
+        "SlowTitForTatPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "slow_tft",
+            "observed": true
+          }
+        },
+        "TitFor2TatPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "tf2t",
+            "observed": true
+          }
+        },
+        "GradualPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "gradual",
+            "observed": true
+          }
+        },
+        "PavlovPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "pavlov",
+            "observed": true
+          }
+        },
+        "ProberPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "prober",
+            "observed": true
+          }
+        },
+        "SoftMajorityPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "soft_majo",
+            "observed": true
+          }
+        },
+        "HardMajorityPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "hard_majo",
+            "observed": true
+          }
+        },
+        "MistrustPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "mistrust",
+            "observed": true
+          }
+        },
+        "MemPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "mem",
+            "observed": true
+          }
+        },
+        "ZDExtortionPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "zd_ext",
+            "observed": true
+          }
+        },
+        "ZDEqualizerPlayer": {
+          "my_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "my_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_name": {
+            "var_type": "deterministic",
+            "var_value": " ",
+            "observed": true
+          },
+          "other_play": {
+            "var_type": "deterministic",
+            "var_value": "C",
+            "observed": true
+          },
+          "other_payoff": {
+            "var_type": "deterministic",
+            "var_value": 1,
+            "observed": true
+          },
+          "strategy_name": {
+            "var_type": "deterministic",
+            "var_value": "zd_equal",
+            "observed": true
+          }
+        }
+      }
+    }
+  }
+}

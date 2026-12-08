@@ -1,0 +1,150 @@
+{
+  "simulation_name": "ipd",
+  "model_name": "ipd",
+  "simulation_parameters": {
+    "total_payoff": 0.0
+  },
+  "schedule": {
+    "MyMxSchd": {
+      "schedule_type": "MixedSchedule"
+    }
+  },
+  "spaces": {
+    "IpdGame": {
+      "space_type": "IpdGame",
+      "space_variables": {
+        "payoffs": 0.0
+      }
+    }
+  },
+  "agents": {
+    "all_c": {
+      "agent_type": "GoodPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "all_d": {
+      "agent_type": "BadPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "random": {
+      "agent_type": "RandomPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "tft_rcl": {
+      "agent_type": "TitForTatWithRecallPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "grim_rcl": {
+      "agent_type": "RancorousPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "perCD": {
+      "agent_type": "PeriodicPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "hard_tft": {
+      "agent_type": "HardTitForTatPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "slow_tft": {
+      "agent_type": "SlowTitForTatPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "tf2t": {
+      "agent_type": "TitFor2TatPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "gradual": {
+      "agent_type": "GradualPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "pavlov": {
+      "agent_type": "PavlovPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "prober": {
+      "agent_type": "ProberPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "soft_majo": {
+      "agent_type": "SoftMajorityPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "hard_majo": {
+      "agent_type": "HardMajorityPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "mistrust": {
+      "agent_type": "MistrustPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    },
+    "mem": {
+      "agent_type": "MemPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 18,
+      "has_observer": true
+    }
+  }
+}

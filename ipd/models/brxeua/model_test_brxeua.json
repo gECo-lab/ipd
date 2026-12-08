@@ -1,0 +1,62 @@
+{
+  "simulation_name": "ipd",
+  "model_name": "ipd",
+  "simulation_parameters": {
+    "total_payoff": 0.0
+  },
+  "schedule": {
+    "MyMxSchd": {
+      "schedule_type": "MixedSchedule"
+    }
+  },
+  "spaces": {
+    "IpdGame": {
+      "space_type": "IpdGame",
+      "space_variables": {
+        "payoffs": 0.0
+      }
+    }
+  },
+  "agents": {
+    "all_c": {
+      "agent_type": "GoodPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 1,
+      "has_observer": true
+    },
+    "all_d": {
+      "agent_type": "BadPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 1,
+      "has_observer": true
+    },
+    "tft_rcl": {
+      "agent_type": "TitForTatWithRecallPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 1,
+      "has_observer": true
+    },
+    "zd_ext": {
+      "agent_type": "ZDExtortionPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 1,
+      "has_observer": true
+    },
+    "zd_Equal": {
+      "agent_type": "ZDEqualizerPlayer",
+      "agent_spaces": {
+        "IpdGame": true
+      },
+      "no_of_agents": 1,
+      "has_observer": true
+    }
+  }
+}
